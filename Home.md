@@ -1,4 +1,4 @@
 # **Welcome to the slcon-mentor wiki!**
 
 ## Getting Started
-* Installation and Local Setup
+* [Installation and Local Setup](https://github.com/AndelaOSP/slcon-mentor/wiki/Installation-and-Local-Setup)
